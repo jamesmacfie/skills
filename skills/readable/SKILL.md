@@ -62,6 +62,7 @@ Run this over anything before you send it:
 11. Spell out an abbreviation on first use. Never "e.g." or "i.e.".
 12. No AI vocabulary: delve, crucial, pivotal, robust, seamless, tapestry, testament, underscore.
 13. No "not just X, but Y". No forced groups of three. No "serves as" where "is" works.
+    No phrase or structure from the banned lists in [references/ai-tells.md](references/ai-tells.md).
 14. Say what it does, not how it feels. Name a mechanism or a number.
 15. Read it aloud. If it doesn't sound like a person, rewrite it.
 16. Read only the first line and the last line. Do they say what to do and what happened?

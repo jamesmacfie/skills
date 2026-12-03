@@ -115,3 +115,44 @@ AI-generated? Whatever you name, fix. Then send.
 30. **Active voice.** Catch "is/are/was/were + past participle" and name the actor. "Queries are
     validated" becomes "the compiler validates queries". Passive is fine when the actor is unknown or
     genuinely doesn't matter.
+
+## Banned phrases
+
+Don't use these, or close variants of them. Most are stock phrases that make a sentence sound
+insightful without saying anything. Say the actual thing instead.
+
+- "One thing that stuck with me"
+- "things that matter"
+- "that's the kind of thing", "those are the kind of"
+- "where it matters most", "what matters most"
+- "collapse into"
+- "load-bearing"
+- "the hard part"
+- "game-changer"
+- "really landed"
+- "quick one"
+- "the X piece", as in "the reachability piece"
+- "the line I keep coming back to", "the part I keep coming back to"
+- "the X is the one", as in "the check he's describing is the one most teams skip"
+- "the kicker"
+- "what no one says", "what nobody tells you"
+- "what I keep hearing", "what I keep seeing", "what I keep coming back to"
+- "the thing that", "the thing to", as in "the thing to be afraid of is"
+- "was never the point", "isn't the point"
+- "is going to stick with me"
+- "the ___ that ___", usually "the ___ that most ___ <verb>", as in "the question that most teams
+  skip"
+- "a <object> the <subject-verb phrase> isn't <verbed>"
+- "where the X does Y"
+
+"Delve" and "landscape" as a metaphor are in the AI vocabulary list above.
+
+## Banned structures
+
+Em dashes and "It's not about X, it's about Y" are covered above. Also don't use:
+
+- Short sentence fragments used as hooks: "The result? Chaos." "Simple. Fast. Done."
+- "It's not X, it's Y", in any form.
+- Rhetorical question hooks: "The most important tool? X."
+- Editorial asides as standalone punchy sentences: "That matters." "Read that again."
+- "X, not Y" contrast headlines: "Answer in hours, not days."
